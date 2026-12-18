@@ -1,0 +1,6 @@
+{
+  "name": "AeroSweep",
+  "description": "Tactical drone, robot vacuum, and AI companion arcade game with precision controls and autonomous pathfinding",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

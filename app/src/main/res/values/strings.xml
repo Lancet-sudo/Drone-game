@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">AeroSweep</string>
+    <string name="app_subtitle">TRI-UNIT TACTICAL OPS</string>
+    <string name="launch_mission">Deploy Squad</string>
+    <string name="controls_lab">Controls &amp; AI Lab</string>
+    <string name="pilot_drone">PILOT: AERO-DRONE</string>
+    <string name="pilot_vacuum">PILOT: SWEEP-VAC</string>
+    <string name="action_pulse">PULSE</string>
+    <string name="action_vortex">VORTEX</string>
+    <string name="action_dash">DASH</string>
+    <string name="action_swap">SWAP</string>
+    <string name="mission_complete">SECTOR CLEANSED</string>
+    <string name="mission_failed">SYSTEM OVERLOAD</string>
+    <string name="retry_sector">Redeploy</string>
+    <string name="return_hangar">Command Hangar</string>
+</resources>
